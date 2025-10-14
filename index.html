@@ -79,7 +79,6 @@ button.ghost{background:#e6eef8;color:var(--accent)}
         <p>Подписи видны всем посетителям сайта. Для каждой стороны выделен отдельный слот: <b>«Dmitriy (Дмитрий)»</b> и <b>«Olesya (Олеся)»</b>.
            Подпись может оставить любой посетитель за указанную сторону; после первого сохранения слот блокируется навсегда.</p>
         <div id="slots-root"></div>
-        <div class="small">Подписи хранятся в файле <code>signatures.json</code> в репозитории GitHub <b>olesya-love-contract/love-contract</b>. Для загрузки подписи сайт будет использовать GitHub API — вам потребуется авторизовать операцию единожды, введя personal access token в окне браузера (токен НЕ хранится на сервере сторонних услуг).</div>
       </div>
     </div>
 
@@ -142,7 +141,7 @@ function attachCanvas(nameKey){
     // ask for token if not present
     let token = sessionStorage.getItem('GHTOKEN');
     if(!token){
-      token = prompt('Введите GitHub personal access token (будет храниться только в этой сессии браузера):');
+      token = prompt('Олеся, Введи GitHub personal access token (будет храниться только в этой сессии браузера):');
       if(!token) return alert('Токен обязателен для сохранения подписи.');
       sessionStorage.setItem('GHTOKEN', token);
     }
